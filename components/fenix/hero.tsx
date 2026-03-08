@@ -58,25 +58,31 @@ export function Hero() {
             </div>
           </div>
           
-          {/* Visual - Logo grande */}
-          <div className="hidden lg:flex justify-center relative">
-            <div className="relative w-[400px] h-[400px] flex items-center justify-center">
+          {/* Video do YouTube */}
+          <div className="flex justify-center relative">
+            <div className="relative w-full max-w-[500px]">
               {/* Glow effect */}
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(201,150,59,0.15),transparent_70%)]" />
+              <div className="absolute -inset-4 bg-[radial-gradient(circle_at_center,rgba(201,150,59,0.2),transparent_70%)] rounded-2xl" />
               
-              {/* Logo */}
-              <img 
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_8221.JPG-KxKEy1vUFCpzTeJmQK2bZxf50BthLQ.jpeg" 
-                alt="Logo Projeto Fênix - Fênix dourada" 
-                className="w-[320px] h-[320px] object-contain relative z-[2] drop-shadow-[0_0_40px_rgba(201,150,59,0.3)]"
-              />
+              {/* Video container */}
+              <div className="relative z-[2] rounded-xl overflow-hidden border border-[rgba(201,150,59,0.3)] shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
+                <div className="relative w-full pt-[56.25%]">
+                  <iframe
+                    className="absolute inset-0 w-full h-full"
+                    src="https://www.youtube.com/embed/uEFLSkLjTwE?rel=0&modestbranding=1"
+                    title="Projeto Fênix - Vídeo institucional"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+              </div>
               
               {/* Floating badges */}
-              <div className="absolute top-5 -right-5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
+              <div className="absolute -top-3 -right-3 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
                 <div className="w-2 h-2 rounded-full bg-[#4caf50] shadow-[0_0_0_3px_rgba(76,175,80,0.2)] animate-pulse-dot flex-shrink-0" />
                 <span>6 apadrinhadas este mes</span>
               </div>
-              <div className="absolute bottom-5 -left-5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
+              <div className="absolute -bottom-3 -left-3 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
                 <span className="text-[var(--gold)]">52</span>
                 <span>aguardando padrinho</span>
               </div>
