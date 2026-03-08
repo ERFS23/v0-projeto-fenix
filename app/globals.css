@@ -1,0 +1,129 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --bg: #0d0b08;
+  --bg2: #120f0a;
+  --bg3: #1a1510;
+  --gold: #c9963b;
+  --gold-light: #e8b96a;
+  --gold-pale: #f5dfa0;
+  --amber: #f0a030;
+  --warm-white: #f5ede0;
+  --muted: #8a7a68;
+  --text: #e8ddd0;
+  --accent-red: #b03a2e;
+  
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card: var(--bg3);
+  --card-foreground: var(--text);
+  --popover: var(--bg3);
+  --popover-foreground: var(--text);
+  --primary: var(--gold);
+  --primary-foreground: var(--bg);
+  --secondary: var(--bg2);
+  --secondary-foreground: var(--text);
+  --muted-color: var(--bg2);
+  --muted-foreground: var(--muted);
+  --accent: var(--gold-light);
+  --accent-foreground: var(--bg);
+  --destructive: var(--accent-red);
+  --destructive-foreground: var(--warm-white);
+  --border: rgba(201, 150, 59, 0.15);
+  --input: rgba(201, 150, 59, 0.15);
+  --ring: var(--gold);
+  --radius: 0.25rem;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted-color);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-[var(--bg)] text-[var(--text)];
+  }
+}
+
+/* Noise overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.35;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes flicker {
+  0%, 100% { opacity: 1; transform: scaleY(1); }
+  40% { opacity: 0.85; transform: scaleY(0.96); }
+  60% { opacity: 0.95; transform: scaleY(1.02); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(76,175,80,0.2); }
+  50% { box-shadow: 0 0 0 6px rgba(76,175,80,0.1); }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-40px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes float-in {
+  from { transform: translateY(80px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-flicker {
+  animation: flicker 3s ease-in-out infinite;
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
+
+.animate-float-in {
+  animation: float-in 1s ease 2s both;
+}
