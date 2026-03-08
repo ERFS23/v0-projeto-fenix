@@ -11,6 +11,7 @@ import { Pricing } from "@/components/fenix/pricing"
 import { Team } from "@/components/fenix/team"
 import { DonationForm } from "@/components/fenix/donation-form"
 import { FAQ } from "@/components/fenix/faq"
+import { ContactChoice } from "@/components/fenix/contact-choice"
 import { FinalCTA } from "@/components/fenix/final-cta"
 import { Footer } from "@/components/fenix/footer"
 import { FloatingCTA } from "@/components/fenix/floating-cta"
@@ -38,6 +39,8 @@ export default function ProjetoFenix() {
         <DonationForm selectedPlan={selectedPlan} />
         <Divider />
         <FAQ />
+        <Divider />
+        <ContactChoice />
         <FinalCTA />
       </main>
       <Footer />
