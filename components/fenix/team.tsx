@@ -7,13 +7,13 @@ const team = [
     name: "Elias",
     role: "Voluntário & Coordenador",
     bio: "Dedica suas férias e tempo livre ao Projeto Fênix, levando esperança e amor às crianças nos abrigos de Curitiba.",
-    initial: "E"
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Imagem%20do%20WhatsApp%20de%202025-02-23%20%C3%A0%28s%29%2015.10.23_97a0b543-1aHXBEL3pTKSsHnyOzmiIdKwz60P69.jpg"
   },
   {
     name: "Alissa Serrano",
     role: "Voluntária & Educadora",
     bio: "Apaixonada por infância e educação, Alissa leva alegria, histórias e muito carinho para cada criança do projeto.",
-    initial: "A"
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg"
   }
 ]
 
@@ -49,10 +49,12 @@ function TeamCard({ member, index }: { member: typeof team[0], index: number }) 
       }`}
       style={{ transitionDelay: `${index * 100}ms` }}
     >
-      <div className="w-full aspect-[3/4] bg-gradient-to-br from-[var(--bg3)] to-[#2a1f12] flex items-center justify-center">
-        <div className="w-24 h-24 rounded-full bg-gradient-to-br from-[#3d2c1a] to-[#5c4020] border-[3px] border-[var(--gold)] flex items-center justify-center font-serif text-[2rem] text-[var(--gold-light)]">
-          {member.initial}
-        </div>
+      <div className="w-full aspect-[3/4] bg-gradient-to-br from-[var(--bg3)] to-[#2a1f12] overflow-hidden">
+        <img 
+          src={member.image} 
+          alt={`Foto de ${member.name}`}
+          className="w-full h-full object-cover object-top"
+        />
       </div>
       <div className="p-6 border-t-2 border-[var(--gold)]">
         <div className="font-serif text-[1.5rem] font-semibold text-[var(--warm-white)] mb-1">{member.name}</div>
