@@ -34,10 +34,10 @@ export function Hero() {
                 ✦ Apadrinhar uma Criança
               </Link>
               <Link 
-                href="#story" 
+                href="#contato" 
                 className="text-[var(--text)] text-[0.9rem] px-5 py-4 rounded-sm no-underline border border-[rgba(201,150,59,0.25)] transition-all duration-200 inline-flex items-center gap-2 hover:border-[var(--gold)] hover:text-[var(--gold-light)]"
               >
-                Conheça a história →
+                Falar com a equipe →
               </Link>
             </div>
             

@@ -17,7 +17,7 @@ export function ContactChoice() {
   }
 
   return (
-    <section className="py-20 relative overflow-hidden">
+    <section id="contato" className="py-20 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(201,150,59,0.05),transparent)] pointer-events-none" />
 
       <div className="max-w-[700px] mx-auto px-6 relative z-[1] text-center">
