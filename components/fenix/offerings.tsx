@@ -14,11 +14,6 @@ const offerings = [
     desc: "Bíblia especialmente desenvolvida para crianças, com ilustrações coloridas e linguagem acessível."
   },
   {
-    icon: "❤️",
-    name: "Vida e Saúde",
-    desc: "Material de saúde e bem-estar infantil com orientações práticas sobre nutrição, higiene e cuidados."
-  },
-  {
     icon: "🌱",
     name: "Alimento Espiritual",
     desc: "Devocionais e histórias bíblicas adaptadas para despertar valores e fé no coração das crianças."
@@ -26,7 +21,7 @@ const offerings = [
   {
     icon: "👼",
     name: "Oferta do Anjo",
-    desc: "Contribuição especial que financia itens de emergência e necessidades específicas de cada criança."
+    desc: "Contribuição especial para quem quer fazer a diferença além do apadrinhamento. Serve para cobrir os custos do projeto e levar presentes às crianças junto com a entrega dos materiais."
   },
   {
     icon: "🎉",

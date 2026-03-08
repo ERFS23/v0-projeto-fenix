@@ -12,12 +12,12 @@ const faqs = [
     answer: "Não trabalhamos com boleto bancário. Aceitamos apenas Cartão de Crédito e PIX, o que garante maior segurança e agilidade no processo."
   },
   {
-    question: "Posso cancelar quando quiser?",
-    answer: "Sim. Você pode cancelar a qualquer momento enviando uma mensagem para nossa equipe no WhatsApp. Não há multa ou período mínimo obrigatório."
+    question: "Como posso acompanhar as doações?",
+    answer: "Você pode acompanhar as doações, assim como outras ações que realizamos, aqui pelo site ou pelo nosso Instagram @projeto_fenixhope."
   },
   {
-    question: "Como sei que meu dinheiro chega às crianças?",
-    answer: "Nossa equipe visita os abrigos regularmente e envia atualizações sobre as crianças atendidas. Você pode acompanhar o impacto do seu apoio através dos nossos canais."
+    question: "Quando serão entregues os materiais?",
+    answer: "Entendemos que é importante que todas as crianças recebam sua Bíblia ilustrada, e não queremos deixar nenhuma de fora. Assim, a entrega será realizada quando todas as crianças receberem um apadrinhamento!"
   },
   {
     question: "Posso conhecer a criança que apadrinho?",

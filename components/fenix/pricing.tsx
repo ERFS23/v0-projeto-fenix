@@ -54,7 +54,7 @@ function PricingCard({ plan, index, onSelect }: { plan: typeof plans[0], index: 
       
       <div className="font-serif text-[3rem] font-bold text-[var(--gold-light)] leading-none">{plan.children}</div>
       <span className="text-[0.75rem] text-[var(--muted)] uppercase tracking-[0.1em] block mt-1 mb-5">
-        {plan.children === 1 ? 'criança' : 'crianças'}
+        {plan.children === 1 ? 'vida' : 'vidas'}
       </span>
       
       <div className="text-[0.85rem] text-[var(--muted)] mb-1.5">12 parcelas de</div>
@@ -91,7 +91,7 @@ export function Pricing({ onSelectPlan }: { onSelectPlan?: (qty: number) => void
           Escolha seu plano
         </div>
         <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] text-[var(--warm-white)] mb-5 font-semibold leading-[1.1] text-center">
-          Quantas crianças você<br /><em className="italic">quer transformar?</em>
+          E você, quantas vidas<br /><em className="italic">quer transformar?</em>
         </h2>
         <p className="text-[1.05rem] text-[var(--muted)] leading-[1.7] max-w-[540px] mx-auto text-center">
           Pagamento via Cartão ou PIX. Sem boleto.

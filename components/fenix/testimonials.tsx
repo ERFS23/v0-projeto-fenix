@@ -4,22 +4,14 @@ import { useEffect, useRef, useState } from "react"
 
 const testimonials = [
   {
-    text: "Comecei com uma criança e hoje apadrinho três. É a melhor coisa que já fiz com R$21 na vida.",
-    author: "Ana Claudia",
-    location: "Curitiba",
-    initial: "A"
+    text: "Participo desse projeto por ver um sentido de eternidade, pode propiciar para essas crianças um instrumento que pode refletir seus futuros eternos, que as palavras que aprenderem podem guiar seus futuros e decisões.",
+    author: "Maria Leonor",
+    location: "Curitiba, Paraná"
   },
   {
-    text: "O processo foi simples, pelo WhatsApp mesmo. Em minutos eu já estava sendo padrinho. Incrível como é fácil fazer o bem.",
-    author: "Roberto Silva",
-    location: "São Paulo",
-    initial: "R"
-  },
-  {
-    text: "Toda vez que pago a mensalidade, imagino aquela criança recebendo o Nosso Amiguinho. Vale cada centavo.",
-    author: "Juliana Moreira",
-    location: "Londrina",
-    initial: "J"
+    text: "Sempre que é para ajudar alguém e para que alguém venha a conhecer Jesus por uma ajuda que é dada, eu acho importante participar. Faz parte da obra do Reino de Deus facilitar para que crianças tenham um encontro com Jesus.",
+    author: "Juan Nelber",
+    location: "Curitiba, Paraná"
   }
 ]
 
@@ -56,12 +48,12 @@ function TestimonialCard({ testimonial, index }: { testimonial: typeof testimoni
       style={{ transitionDelay: `${index * 100}ms` }}
     >
       <div className="text-[var(--gold)] text-[0.85rem] tracking-[2px] mb-4">★★★★★</div>
-      <p className="font-serif italic text-[1.15rem] text-[var(--warm-white)] leading-[1.5] mb-5">
+      <p className="font-serif italic text-[1.15rem] text-[var(--warm-white)] leading-[1.6] mb-5">
         "{testimonial.text}"
       </p>
       <div className="text-[0.8rem] text-[var(--muted)] uppercase tracking-[0.1em] flex items-center gap-3">
-        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--bg)] to-[#3d2c1a] border border-[var(--gold)] flex items-center justify-center text-[0.7rem] text-[var(--gold-light)] font-serif italic">
-          {testimonial.initial}
+        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[var(--bg)] to-[#3d2c1a] border border-[var(--gold)] flex items-center justify-center text-[0.7rem] text-[var(--gold-light)] font-serif italic flex-shrink-0">
+          {testimonial.author[0]}
         </div>
         <span>{testimonial.author} · {testimonial.location}</span>
       </div>
@@ -81,7 +73,7 @@ export function Testimonials() {
           O que dizem nossos<br /><em className="italic">padrinhos e madrinhas</em>
         </h2>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-14">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-14 max-w-[900px] mx-auto">
           {testimonials.map((testimonial, index) => (
             <TestimonialCard key={testimonial.author} testimonial={testimonial} index={index} />
           ))}

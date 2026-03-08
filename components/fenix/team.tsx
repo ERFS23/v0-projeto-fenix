@@ -4,15 +4,15 @@ import { useEffect, useRef, useState } from "react"
 
 const team = [
   {
-    name: "Elias",
-    role: "Voluntário & Coordenador",
-    bio: "Dedica suas férias e tempo livre ao Projeto Fênix, levando esperança e amor às crianças nos abrigos de Curitiba.",
+    name: "Elias Serrano",
+    role: "Estudante de Direito",
+    bio: "Dedica suas férias e tempo livre ao Projeto Fênix, levando esperança e amor às crianças nas casas lares de Curitiba.",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Imagem%20do%20WhatsApp%20de%202025-02-23%20%C3%A0%28s%29%2015.10.23_97a0b543-1aHXBEL3pTKSsHnyOzmiIdKwz60P69.jpg"
   },
   {
-    name: "Alissa Serrano",
-    role: "Voluntária & Educadora",
-    bio: "Apaixonada por infância e educação, Alissa leva alegria, histórias e muito carinho para cada criança do projeto.",
+    name: "Alissa Nuñez",
+    role: "Estudante de Medicina",
+    bio: "Lidera projetos missionários com crianças desde 2024, entende a missão como seu chamado e propósito de vida. Entende a oportunidade de servir como um privilégio.",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg"
   }
 ]
@@ -77,7 +77,7 @@ export function Team() {
           Conheça nossa<br /><em className="italic">equipe de voluntários</em>
         </h2>
         <p className="text-[1.05rem] text-[var(--muted)] leading-[1.7] max-w-[540px] mx-auto text-center">
-          Dedicados a transformar vidas nos abrigos de Curitiba nas férias e além.
+          Dedicados a alcançar e transformar vidas, levando o amor de Jesus para crianças!
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mt-14 max-w-[800px] mx-auto">
