@@ -58,40 +58,27 @@ export function Hero() {
             </div>
           </div>
           
-          {/* Visual */}
+          {/* Visual - Logo grande */}
           <div className="hidden lg:flex justify-center relative">
-            <div className="relative w-[380px] h-[460px]">
-              {/* Cards behind */}
-              <div className="absolute w-[260px] h-[340px] top-5 left-2.5 bg-gradient-to-br from-[#1a1410] to-[#201810] border border-[rgba(201,150,59,0.1)] rounded z-[1] -rotate-[5deg]" />
-              <div className="absolute w-[260px] h-[340px] top-5 right-2.5 bg-gradient-to-br from-[#1a1410] to-[#201810] border border-[rgba(201,150,59,0.1)] rounded z-[1] rotate-[5deg]" />
+            <div className="relative w-[400px] h-[400px] flex items-center justify-center">
+              {/* Glow effect */}
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(201,150,59,0.15),transparent_70%)]" />
               
-              {/* Main card */}
-              <div className="absolute w-[300px] h-[380px] top-10 left-1/2 -translate-x-1/2 bg-gradient-to-br from-[var(--bg3)] to-[#241c12] border border-[rgba(201,150,59,0.2)] rounded flex flex-col items-center justify-center gap-4 p-8 z-[3]">
-                <div className="w-[100px] h-[100px] rounded-full bg-gradient-to-br from-[#3d2c1a] to-[#5c4020] border-[3px] border-[var(--gold)] flex items-center justify-center font-serif text-[2.4rem] text-[var(--gold-light)] relative">
-                  M
-                  <span className="absolute -top-2 -right-1 text-[0.9rem] text-[var(--gold)]">✦</span>
-                </div>
-                <div className="text-center">
-                  <div className="font-serif text-[1.6rem] font-semibold text-[var(--warm-white)]">Maria, 7 anos</div>
-                  <div className="text-[0.8rem] text-[var(--muted)] tracking-[0.08em] uppercase">Abrigo Lar da Esperança</div>
-                </div>
-                <div className="bg-[rgba(201,150,59,0.12)] border border-[rgba(201,150,59,0.3)] text-[var(--gold-light)] text-[0.75rem] px-3.5 py-1.5 rounded-full tracking-[0.05em]">
-                  ✦ Aguardando padrinho
-                </div>
-                <p className="text-[0.85rem] text-[var(--muted)] text-center leading-[1.5]">
-                  <strong className="text-[var(--gold-pale)]">52 crianças</strong> como Maria<br />
-                  ainda esperam por um padrinho
-                </p>
-              </div>
+              {/* Logo */}
+              <img 
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_8221.JPG-KxKEy1vUFCpzTeJmQK2bZxf50BthLQ.jpeg" 
+                alt="Logo Projeto Fênix - Fênix dourada" 
+                className="w-[320px] h-[320px] object-contain relative z-[2] drop-shadow-[0_0_40px_rgba(201,150,59,0.3)]"
+              />
               
               {/* Floating badges */}
-              <div className="absolute top-0 -right-5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
+              <div className="absolute top-5 -right-5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
                 <div className="w-2 h-2 rounded-full bg-[#4caf50] shadow-[0_0_0_3px_rgba(76,175,80,0.2)] animate-pulse-dot flex-shrink-0" />
-                <span>6 apadrinhadas este mês</span>
+                <span>6 apadrinhadas este mes</span>
               </div>
-              <div className="absolute bottom-2.5 -left-2.5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
-                <span>🙏</span>
-                <span>52 aguardando amor</span>
+              <div className="absolute bottom-5 -left-5 bg-[var(--bg3)] border border-[rgba(201,150,59,0.3)] rounded-lg px-4 py-2.5 flex items-center gap-2.5 text-[0.8rem] z-10 whitespace-nowrap backdrop-blur-lg">
+                <span className="text-[var(--gold)]">52</span>
+                <span>aguardando padrinho</span>
               </div>
             </div>
           </div>
