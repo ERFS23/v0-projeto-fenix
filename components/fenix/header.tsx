@@ -16,7 +16,7 @@ export function Header() {
         </span>
       </Link>
       <Link 
-        href="#donation-form" 
+        href="#contato" 
         className="bg-[var(--gold)] text-[var(--bg)] font-sans font-semibold text-[0.85rem] tracking-[0.08em] uppercase px-5 py-2.5 rounded-sm no-underline transition-all duration-200 hover:bg-[var(--gold-light)] hover:-translate-y-px"
       >
         Apadrinhe Agora

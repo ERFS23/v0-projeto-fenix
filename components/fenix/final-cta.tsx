@@ -17,7 +17,7 @@ export function FinalCTA() {
           Por menos de R$1 por dia, você pode ser o padrinho que uma criança vai lembrar para sempre.
         </p>
         <Link 
-          href="#donation-form"
+          href="#contato"
           className="bg-gradient-to-br from-[var(--gold)] to-[var(--amber)] text-[var(--bg)] font-semibold text-[1.05rem] tracking-[0.04em] px-12 py-[18px] rounded-sm no-underline transition-all duration-300 inline-flex items-center gap-2 hover:-translate-y-0.5 hover:shadow-[0_8px_32px_rgba(201,150,59,0.3)]"
         >
           ✦ Apadrinhar Agora — R$21,65/mês

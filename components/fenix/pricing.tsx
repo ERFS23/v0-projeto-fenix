@@ -77,7 +77,7 @@ export function Pricing({ onSelectPlan }: { onSelectPlan?: (qty: number) => void
     if (onSelectPlan) {
       onSelectPlan(qty)
     }
-    const formSection = document.getElementById('donation-form')
+    const formSection = document.getElementById('contato')
     if (formSection) {
       formSection.scrollIntoView({ behavior: 'smooth' })
     }
