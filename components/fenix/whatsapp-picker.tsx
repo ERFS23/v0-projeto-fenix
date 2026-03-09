@@ -13,7 +13,7 @@ const CONSULTORS = [
     name: "Alissa Nuñez",
     role: "Estudante universitária",
     phone: "5541991910915",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg",
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/aaaaaaaa-KjncewpVojbizmG2DQIMPj9yZLcANF.jpeg",
   },
 ]
 

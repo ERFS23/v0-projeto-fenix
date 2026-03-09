@@ -65,7 +65,7 @@ export function ContactChoice() {
           >
             <div className="flex-shrink-0">
               <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg"
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/aaaaaaaa-KjncewpVojbizmG2DQIMPj9yZLcANF.jpeg"
                 alt="Foto de Alissa"
                 className="w-14 h-14 rounded-full object-cover object-top border-2 border-[rgba(201,150,59,0.3)] group-hover:border-[rgba(37,211,102,0.5)] transition-colors duration-300"
               />
