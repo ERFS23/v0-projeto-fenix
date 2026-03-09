@@ -5,13 +5,13 @@ import { useEffect, useRef, useState } from "react"
 const team = [
   {
     name: "Elias Serrano",
-    role: "Estudante de Direito",
+    role: "Estudante universitário",
     bio: "Dedica suas férias e tempo livre ao Projeto Fênix, levando esperança e amor às crianças nas casas lares de Curitiba.",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Imagem%20do%20WhatsApp%20de%202025-02-23%20%C3%A0%28s%29%2015.10.23_97a0b543-1aHXBEL3pTKSsHnyOzmiIdKwz60P69.jpg"
   },
   {
     name: "Alissa Nuñez",
-    role: "Estudante de Medicina",
+    role: "Estudante universitária",
     bio: "Lidera projetos missionários com crianças desde 2024, entende a missão como seu chamado e propósito de vida. Entende a oportunidade de servir como um privilégio.",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg"
   }

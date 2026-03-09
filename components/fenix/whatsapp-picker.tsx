@@ -5,13 +5,13 @@ import { useState, useRef, useEffect } from "react"
 const CONSULTORS = [
   {
     name: "Elias Serrano",
-    role: "Coordenador",
+    role: "Estudante universitário",
     phone: "5519981481280",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Imagem%20do%20WhatsApp%20de%202025-02-23%20%C3%A0%28s%29%2015.10.23_97a0b543-1aHXBEL3pTKSsHnyOzmiIdKwz60P69.jpg",
   },
   {
     name: "Alissa Nuñez",
-    role: "Voluntária",
+    role: "Estudante universitária",
     phone: "5541991910915",
     image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Alissa%20Serrano%F0%9F%92%95.JPG-gkqFc6ry65D9RoPZJEFW4s7sAvJyOb.jpeg",
   },
