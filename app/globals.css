@@ -124,6 +124,15 @@ html {
   animation: shimmer 2s infinite;
 }
 
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 .animate-float-in {
   animation: float-in 1s ease 2s both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.18s ease both;
 }
